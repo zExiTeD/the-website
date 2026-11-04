@@ -34,9 +34,7 @@ func HomeHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	render(w, "home", PageData{
-		Title: "Home",
-	})
+	render(w, "home", PageData{ Title: "Home", })
 }
 
 func AboutHandler(w http.ResponseWriter, r *http.Request) {

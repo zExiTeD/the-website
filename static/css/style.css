@@ -28,3 +28,22 @@ a {
 main {
     padding: 40px;
 }
+
+.hero {
+    text-align: center;
+}
+
+.hero h1 {
+    margin-bottom: 15px;
+}
+
+#three-container {
+    width: 100%;
+    height: 500px;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+#three-container canvas {
+    display: block;
+}
