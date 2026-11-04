@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html, body {
+    min-height: 100%;
+}
+
 body {
     font-family: sans-serif;
     background: #111;
@@ -26,22 +30,19 @@ a {
 }
 
 main {
-    padding: 40px;
-}
-
-.hero {
-    text-align: center;
-}
-
-.hero h1 {
-    margin-bottom: 15px;
+    position: relative;
+    padding: 0;
+    isolation: isolate;
 }
 
 #three-container {
+    position: fixed;
+    inset: 0;
     width: 100%;
-    height: 500px;
-    margin-top: 30px;
+    height: 100vh;
     overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
 }
 
 #three-container canvas {

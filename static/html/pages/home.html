@@ -1,16 +1,29 @@
 {{ define "content" }}
-<section class="min-h-screen flex flex-col items-center justify-center px-6">
 
-    <h1 class="text-6xl font-bold tracking-tight">
-        Welcome
+<div id="three-container"></div>
+
+<section class="relative z-10 h-screen flex items-center justify-center pointer-events-none">
+    <h1 class="text-6xl font-bold">
+        THE HACKATHON
     </h1>
-
-    <p class="mt-4 text-zinc-400 text-lg">
-        Go + Tailwind + Three.js
-    </p>
-
-    <div id="three-container" class="mt-12 w-full max-w-4xl h-[450px] rounded-2xl overflow-hidden border border-zinc-800">
-    </div>
-
 </section>
+
+<section id="timeline" class="relative z-10 h-screen flex items-center justify-center pointer-events-none">
+    <h2 class="text-5xl font-bold">
+        TIMELINE
+    </h2>
+</section>
+
+<section class="relative z-10 h-screen flex items-center justify-center pointer-events-none">
+    <h2 class="text-5xl font-bold">
+      REGISTER
+    </h2>
+</section>
+
+<section class="relative z-10 h-screen flex items-center justify-center pointer-events-none">
+    <h2 class="text-5xl font-bold">
+        The End
+    </h2>
+</section>
+
 {{ end }}
